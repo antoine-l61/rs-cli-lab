@@ -1,0 +1,5 @@
+# local ignores - antoine-l61
+*.swp
+*.log
+.DS_Store
+target/
